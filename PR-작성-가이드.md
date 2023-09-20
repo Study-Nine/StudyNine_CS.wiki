@@ -19,3 +19,8 @@
 * [ ] 📚 아래에 예상질문, 참고자료 포함시켰는가?
 
 * [ ] 🔖 라벨은 등록했는가? ex. `algorithm`, `database`, `readme`
+
+* [ ] ⚡️ 이슈와 PR은 잘 묶었는가?
+
+* [ ] ❄️ Closed #IssueNumber를 작성했는가?
+
