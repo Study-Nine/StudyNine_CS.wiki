@@ -1,0 +1,11 @@
+## PR 이용 방법
+
+1. 브랜치를 만든다 주제/챕터 <br> 
+   예) ex OS/dead-lock <br>
+      -> kebab 컨벤션을 따른다 <br> <br>
+2. 각 디렉터리 별 READMD.md의 주제 목록 중 하나를 선정 <br> <br>
+3. 디렉터리에 해당 주제 이름의 md 파일 생성 <br> 
+   -> 예) network_sop_and_cors.md <br> <br>
+4. md 파일 작성 후 main 브랜치로 `PR <br><br>
+5. PR 작성은 작성자와 주제명을 포함시켜 넣는다. <br>
+   예) [세영] 임계 영역과 데드락
