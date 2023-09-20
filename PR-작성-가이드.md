@@ -1,7 +1,7 @@
 ## PR 이용 방법
 
 1. 브랜치를 만든다 주제/챕터 <br> 
-   예) ex OS/dead-lock <br>
+   예) ex os/dead-lock (소문자만) <br>
       -> kebab 컨벤션을 따른다 <br> <br>
 2. 각 디렉터리 별 READMD.md의 주제 목록 중 하나를 선정 <br> <br>
 3. 디렉터리에 해당 주제 이름의 md 파일 생성 <br> 
